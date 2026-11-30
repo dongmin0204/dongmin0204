@@ -32,7 +32,7 @@
  
 | Period | Organization | Role |
 |:---|:---|:---|
-| 2026.07 ~ | ANT (DnK solutions) | FDE / DevOps Intern |
+| 2026.08 ~ | ANT (DnK solutions) | FDE / DevOps Intern |
 | 2026.01 ~ | [Dongguk iSN LAB](https://sites.google.com/dgu.ac.kr/dongguk-univ-isn-lab/dgu-isn-lab?authuser=0) | Research Intern — FaaS Autoscaling |
 | 2026.01 ~ 2026.08 | [Dongguk Software Education Institute](https://sw.dongguk.edu/mainPage.do) | GPU Server Admin Intern |
 | 2025 | [GDGoC Dongguk](https://github.com/GDSC-DGU) | Web/App Core Member |
