@@ -32,11 +32,12 @@
  
 | Period | Organization | Role |
 |:---|:---|:---|
-| 2026.01 ~ | [Dongguk Software Education Institute](https://sw.dongguk.edu/mainPage.do) | GPU Server Admin |
+| 2026.07 ~ | ANT (DnK solutions) | FDE / DevOps Intern |
 | 2026.01 ~ | [Dongguk iSN LAB](https://sites.google.com/dgu.ac.kr/dongguk-univ-isn-lab/dgu-isn-lab?authuser=0) | Research Intern — FaaS Autoscaling |
+| 2026.01 ~ 2026.08 | [Dongguk Software Education Institute](https://sw.dongguk.edu/mainPage.do) | GPU Server Admin Intern |
 | 2025 | [GDGoC Dongguk](https://github.com/GDSC-DGU) | Web/App Core Member |
 | 2024.07 ~ 2025.02 | AiCPS LAB | Research Intern |
-| 2024 ~ 2025 | [Farm System](https://github.com/DguFarmSystem/FarmSystem-FE) | 3기 보안/웹 → 4기 FE 파트장 |
+| 2024 ~ 2025 | [Farm System](https://github.com/DguFarmSystem/FarmSystem-FE) | Security & Web (Gen 3) → Frontend Lead (Gen 4) |
  
 ---
 
@@ -68,7 +69,7 @@
       <br/>
       <sub>SoftBank Cloud Hackathon Finalist</sub>
       <br/><br/>
-      <sub>DeepSeek EPLB 기반 서버리스 Prewarm Controller<br/>EMA 예측 + EPLB 로드밸런싱으로 Cold Start 최적화</sub>
+      <sub>Serverless prewarm controller based on DeepSeek EPLB<br/>Reduces cold starts with EMA forecasting and EPLB load balancing</sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
@@ -76,12 +77,12 @@
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/2025-X-Thon-Team10-JobShorts">
-        <b>🥈 JobShorts (잡으숏)</b>
+        <b>🥈 JobShorts</b>
       </a>
       <br/>
-      <sub>동국대 X-THON 우수상</sub>
+      <sub>Dongguk X-THON, Excellence Award</sub>
       <br/><br/>
-      <sub>숏폼 기반 채용 플랫폼<br/>기업-구직자 매칭 서비스</sub>
+      <sub>Short-form video hiring platform<br/>Matches companies with job seekers</sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -95,9 +96,9 @@
         <b>🥈 CubeAI</b>
       </a>
       <br/>
-      <sub>오픈소스 개발 경진대회 2등</sub>
+      <sub>Open Source Development Contest, 2nd Place</sub>
       <br/><br/>
-      <sub>AI 교육 플랫폼</sub>
+      <sub>AI education platform</sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -107,9 +108,9 @@
         <b>🌱 Farm System Homepage</b>
       </a>
       <br/>
-      <sub>동국대 SW 동아리 공식 홈페이지</sub>
+      <sub>Official website of Dongguk's software club</sub>
       <br/><br/>
-      <sub>TF팀 FE 팀원으로 참여</sub>
+      <sub>Frontend developer on the task force team</sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -124,10 +125,10 @@
 | Year | Award | About |
 |:---:|:---|:---|
 | 2025 | 🥇 **SoftBank Cloud Hackathon** — Finalist ||
-| 2025 | 🥇 **AIoT 창의적 공학 설계 경진대회** — 최우수상 ||
-| 2025 | 🥈 **동국대 첨단융합대학 X-THON** — 우수상 ||
-| 2025 | 🥈 **동국대 오픈소스 개발 경진대회** — 2등 ||
-| 2024 | 🥇 **제1회 AI융합소프트웨어학부 해커톤** — 최우수상 ||
+| 2025 | 🥇 **AIoT Creative Engineering Design Competition** — Grand Prize ||
+| 2025 | 🥈 **Dongguk College of Advanced Convergence X-THON** — Excellence Award ||
+| 2025 | 🥈 **Dongguk Open Source Development Contest** — 2nd Place ||
+| 2024 | 🥇 **1st School of AI Convergence Software Hackathon** — Grand Prize ||
 
 ---
 
