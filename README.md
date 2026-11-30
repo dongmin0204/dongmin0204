@@ -40,6 +40,21 @@
  
 ---
 
+###  Open Source Contributions
+
+| Project | Contribution | Status |
+|:---|:---|:---|
+| [gitlab-org/gitlab-runner](https://gitlab.com/gitlab-org/gitlab-runner) | [!7985](https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/7985) Fix the 18.10 regression that logged `Could not create cache adapter` on every job when `[runners.cache]` has no `Type` | Approved |
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | [#4543](https://github.com/llm-d/llm-d-router/pull/4543) Validate the static usage limit policy threshold in flow control | Merged |
+| [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | [#4595](https://github.com/llm-d/llm-d-router/pull/4595) Add attribute counts to the scheduler endpoint snapshot benchmark | Merged |
+| [vllm-project/aibrix](https://github.com/vllm-project/aibrix) | [#3603](https://github.com/vllm-project/aibrix/pull/3603) Move gateway error-response builders into the `errresp` package | Merged |
+
+<div align="center">
+
+[![GitLab Contributor Stats](https://contributors.gitlab.com/users/dongmin0204/banner.svg)](https://contributors.gitlab.com/users/dongmin0204)
+
+</div>
+
 ---
 
 ###  Featured Projects
