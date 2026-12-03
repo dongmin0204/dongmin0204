@@ -45,6 +45,7 @@
 
 | Project | Contribution | Status |
 |:---|:---|:---|
+| [gitlab-org/gitlab-runner](https://gitlab.com/gitlab-org/gitlab-runner) | [!8055](https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/8055) Remove every leftover git lock file before fetching, so a stale `.git/logs/HEAD.lock` no longer makes auto gc fail on every job | Merged ([commit](https://github.com/gitlabhq/gitlab-runner/commit/bab4ca10bdafdee3c2e7910bf72eb2299b2d9a91)) |
 | [gitlab-org/gitlab-runner](https://gitlab.com/gitlab-org/gitlab-runner) | [!7985](https://gitlab.com/gitlab-org/gitlab-runner/-/merge_requests/7985) Fix the 18.10 regression that logged `Could not create cache adapter` on every job when `[runners.cache]` has no `Type` | Approved |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | [#4543](https://github.com/llm-d/llm-d-router/pull/4543) Validate the static usage limit policy threshold in flow control | Merged |
 | [llm-d/llm-d-router](https://github.com/llm-d/llm-d-router) | [#4595](https://github.com/llm-d/llm-d-router/pull/4595) Add attribute counts to the scheduler endpoint snapshot benchmark | Merged |
