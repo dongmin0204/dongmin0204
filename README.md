@@ -8,8 +8,6 @@
 [![Solved.ac](https://img.shields.io/badge/solved.ac-17CE3A?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyTDMgN2w5IDE1IDktMTV6Ii8+PC9zdmc+&logoColor=white)](https://solved.ac/nm2205)
 </div>
 
-<p align="center"><b>Infrastructure engineer who re-verifies a fix after it ships.</b><br/><sub>GPU server room · on-prem IDC · CI/CD · upstream contributions</sub></p>
-
 ---
 
 ###  Tech Stack
