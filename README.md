@@ -6,25 +6,37 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%EB%8F%99%EB%AF%BC-%EB%B0%B1-2b0345254/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:)
 [![Solved.ac](https://img.shields.io/badge/solved.ac-17CE3A?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyTDMgN2w5IDE1IDktMTV6Ii8+PC9zdmc+&logoColor=white)](https://solved.ac/nm2205)
-[![Portfolio](https://img.shields.io/badge/Portfolio-eeeeee?style=flat-square&logo=googlechrome&logoColor=000000)](https://dongmin0204.github.io/)
 </div>
 
-
+<p align="center"><b>Infrastructure engineer who re-verifies a fix after it ships.</b><br/><sub>GPU server room · on-prem IDC · CI/CD · upstream contributions</sub></p>
 
 ---
 
 ###  Tech Stack
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![OpenFaaS](https://img.shields.io/badge/OpenFaaS-3B5EE9?style=flat-square&logo=openfaas&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=000)
+![NFS](https://img.shields.io/badge/NFS%20%2B%20Kerberos-555555?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![GitLab CI](https://img.shields.io/badge/GitLab%20CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+
+---
+
+###  Case Studies
+
+| Case | What I did | Result |
+|:---|:---|:---|
+| **NFS session slot stall**<br/><sub>GPU server room · 10 GPU nodes, 268TB NFS home</sub> | Traced a 6-day home-directory hang with `mountstats`, NFS tracepoints and kernel source down to an old NAS kernel that never reclaims a stuck slot; ruled out the idmap theory with a kprobe measurement | Kernel rebuild (3.10 → 6.12)<br/>slot wait peak **587 → 12** |
+| **updatedb disk saturation**<br/><sub>same NAS</sub> | Looked at 10-minute peaks instead of the daily average, found `updatedb` scanning 140M home files; after it came back with an OS rebuild, started keeping server config in Git + Ansible | %util ≥ 95% intervals<br/>**63–65/day → 3** |
+| **Production DB backup & restore test**<br/><sub>on-prem IDC · PostgreSQL</sub> | Replaced replication + manual dumps with pgBackRest (WAL archiving) on the standby, kept copies on standby and NAS, restored into a separate DB to verify | Data loss window **≤ 5 min**<br/>NAS-only restore passed, monthly auto restore test |
+| **CI/CD**<br/><sub>GitLab CE · 5 developers</sub> | Asked to "optimize tests", measured 952 pipelines first; cancelled duplicates, serialized deploys with `resource_group`, added standby runner and automatic rollback | Duplicate runs **41% → 1.1%**<br/>Deploy overlaps **0 / 199** |
 
 ---
 
@@ -64,6 +76,19 @@
 <table>
   <tr>
     <td align="center" width="50%">
+      <a href="https://github.com/CSID-DGU/admin_infra">
+        <b>GPU Server Room Automation</b>
+      </a>
+      <br/>
+      <sub>Dongguk GPU server room · 32 PRs</sub>
+      <br/><br/>
+      <sub>Account and container provisioning for GPU nodes<br/>Kerberos NFS home, GID management, expiry cleanup</sub>
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+    </td>
+    <td align="center" width="50%">
       <a href="https://github.com/2025-softbank-hackathon-final-navy/AI_Traffic_Controller">
         <b>AI Traffic Controller</b>
       </a>
@@ -75,46 +100,6 @@
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/2025-X-Thon-Team10-JobShorts">
-        <b>🥈 JobShorts</b>
-      </a>
-      <br/>
-      <sub>Dongguk X-THON, Excellence Award</sub>
-      <br/><br/>
-      <sub>Short-form video hiring platform<br/>Matches companies with job seekers</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/DGU-Cube-AI">
-        <b>🥈 CubeAI</b>
-      </a>
-      <br/>
-      <sub>Open Source Development Contest, 2nd Place</sub>
-      <br/><br/>
-      <sub>AI education platform</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    </td>
-    <td align="center" width="50%">
-      <a href="https://farmsystem.kr">
-        <b>🌱 Farm System Homepage</b>
-      </a>
-      <br/>
-      <sub>Official website of Dongguk's software club</sub>
-      <br/><br/>
-      <sub>Frontend developer on the task force team</sub>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
     </td>
   </tr>
 </table>
