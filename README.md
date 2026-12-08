@@ -30,7 +30,7 @@
 
 | Case | What I did | Result |
 |:---|:---|:---|
-| **NFS session slot stall**<br/><sub>GPU server room · 10 GPU nodes, 268TB NFS home</sub> | Traced a 6-day home-directory hang with `mountstats`, NFS tracepoints and kernel source down to an old NAS kernel that never reclaims a stuck slot; ruled out the idmap theory with a kprobe measurement | Kernel rebuild (3.10 → 6.12)<br/>slot wait peak **587 → 12** |
+| **NFS session slot stall**<br/><sub>GPU server room · 10 GPU nodes, 268TB NFS home</sub> | Followed a home-directory hang with `mountstats`, NFS tracepoints and kernel source; judged it an old NAS kernel bug that never reclaims a stuck slot and wrote it up as the case for a kernel rebuild; ruled out the idmap theory with a kprobe measurement | Kernel rebuild (3.10 → 6.12)<br/>slot wait peak **587 → 12** |
 | **updatedb disk saturation**<br/><sub>same NAS</sub> | Looked at 10-minute peaks instead of the daily average, found `updatedb` scanning 140M home files; after it came back with an OS rebuild, started keeping server config in Git + Ansible | %util ≥ 95% intervals<br/>**63–65/day → 3** |
 | **Production DB backup & restore test**<br/><sub>on-prem IDC · PostgreSQL</sub> | Replaced replication + manual dumps with pgBackRest (WAL archiving) on the standby, kept copies on standby and NAS, restored into a separate DB to verify | Data loss window **≤ 5 min**<br/>NAS-only restore passed, monthly auto restore test |
 | **CI/CD**<br/><sub>GitLab CE · 5 developers</sub> | Asked to "optimize tests", measured 952 pipelines first; cancelled duplicates, serialized deploys with `resource_group`, added standby runner and automatic rollback | Duplicate runs **41% → 1.1%**<br/>Deploy overlaps **0 / 199** |
